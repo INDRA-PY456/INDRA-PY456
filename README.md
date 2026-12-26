@@ -1,7 +1,4 @@
 
-<p align="center"><a href="https://anuraghazra.github.io"><img width="80%" alt="Hello, I'm Anurag. I do open source!" src="./assets/gh-readme-header.png" /></a></p>
-
-<br />
 <h1 align="center">SURENDRA KONETI</h1>
 
 <h3 align="center">Student | Developer | Open Source Enthusiast</h3>
@@ -42,8 +39,7 @@
   &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/github/FFFFFF" height="30" alt="GitHub"/>
   &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/visualstudiocode/FFFFFF" height="30" alt="VS Code"/>
-  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" height="35" alt="VS Code"/>
   <img src="https://cdn.simpleicons.org/linux/FFFFFF" height="30" alt="Linux"/>
 </p>
 <p align="center">
