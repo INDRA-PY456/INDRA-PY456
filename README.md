@@ -43,3 +43,6 @@
   &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/linux/FFFFFF" height="30" alt="Linux"/>
 </p>
+<p align="center">
+  <img src="./assets/WALL.png" width="100%" alt="My banner"/>
+</p>
