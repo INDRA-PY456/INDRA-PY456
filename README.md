@@ -11,12 +11,12 @@
 
 About Me
 
-Not a pro (yet), just someone who likes breaking things, fixing them, and figuring out how they work.
+-Not a pro (yet), just someone who likes breaking things, fixing them, and figuring out how they work.
 
-Python, Java, C/C++.
+-Python, Java, C/C++.
 Into cybersecurity, AI/ML and building cool stuff.
 
-Still learning. Still experimenting. Never really done.
+-Still learning. Still experimenting. Never really done.
 
 ---
 
