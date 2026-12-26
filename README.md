@@ -23,7 +23,7 @@
 <p align="center">
   <img src="https://cdn.simpleicons.org/python/FFFFFF" height="35" alt="Python"/>
   &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/java/FFFFFF" height="35" alt="Java"/>
+  <img src="https://cdn.simpleicons.org/openjdk/FFFFFF" height="35" alt="Java"/>
   &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/cplusplus/FFFFFF" height="35" alt="C++"/>
   &nbsp;&nbsp;
