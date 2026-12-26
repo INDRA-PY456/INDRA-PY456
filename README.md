@@ -39,7 +39,7 @@
   &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/github/FFFFFF" height="30" alt="GitHub"/>
   &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" height="35" alt="VS Code"/>
+  
   <img src="https://cdn.simpleicons.org/linux/FFFFFF" height="30" alt="Linux"/>
 </p>
 <p align="center">
