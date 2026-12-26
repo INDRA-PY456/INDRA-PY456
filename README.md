@@ -9,12 +9,14 @@
 
 ---
 
-## About Me
+About Me
 
-- Currently learning Python, Java and C/C++.
-- Interested in Cybersecurity, AI/ML and Software Development.
-- Exploring open-source contributions and Google Summer of Code.
-- Building practical projects that solve real-world problems.
+Not a pro (yet), just someone who likes breaking things, fixing them, and figuring out how they work.
+
+Python, Java, C/C++.
+Into cybersecurity, AI/ML and building cool stuff.
+
+Still learning. Still experimenting. Never really done.
 
 ---
 
